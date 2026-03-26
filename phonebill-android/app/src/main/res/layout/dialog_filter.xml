@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <EditText
+        android:importantForAutofill="no"
+        android:id="@+id/beginTimeInput"
+        android:hint="@string/search_filter_dialog_begin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- linter suggests adding inputType = "dateTime" but that breaks the dialog validation, so we'll ignore it -->
+    <EditText
+        android:importantForAutofill="no"
+        android:id="@+id/endTimeInput"
+        android:hint="@string/search_filter_dialog_end"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"/>
+
+</LinearLayout>

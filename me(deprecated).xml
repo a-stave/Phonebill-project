@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE student PUBLIC "-//Joy of Coding at PSU//DTD Grade Book//EN" "http://www.cs.pdx.edu/~whitlock/dtds/gradebook.dtd">
+<student enrolled-section="undergraduate">
+<id>astave</id>
+<firstName>Aaron</firstName>
+<lastName>Stave</lastName>
+<email>aaron.stave@gmail.com</email>
+<major>Computer Science</major>
+<github-user-name>a-stave</github-user-name>
+<notes>
+<note>Aaron Stave would like to learn I took a .NET Development course over the summer, and this term I'm also enrolled in Catarina's Full-Stack course. I hope this course complements those and helps build familiarity with common languages, frameworks, and patterns. I'm also eager to learn about Java in particular (it's wild how popular it is!) and also how to create Android apps. Finally, I hope -- given the applied nature of the course -- that we find time to talk about what things are like when working in industry.</note>
+<note>Aaron Stave has these comments: I have next to no experience with Java... While I anticipate a fairly steep learning curve in the first few weeks, I'm not entirely sure what to expect and would appreciate any guidance or expectations on the topic. If Java really is like C then maybe it won't be as bad as I fear; on the other hand, if learning the syntax is something I must address as soon as possible then a comment to that effect would help me pace myself appropriately. Other than that I'm looking forward to this term!</note>
+</notes>
+</student>

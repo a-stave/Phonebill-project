@@ -1,0 +1,23 @@
+<resources>
+    <string name="menu_title">PhoneBill App</string>
+    <string name="menu_add_calls">Add Calls</string>
+    <string name="menu_search_calls">Search Calls</string>
+    <string name="menu_help">Help</string>
+    <string name="menu_exit">Exit</string>
+    <string name="search_back">Back</string>
+    <string name="search_filter">Filter</string>
+    <string name="search_clear_filter">Clear</string>
+    <string name="search_filter_dialog_begin">Begin time (M/D/YYYY H:MM AM/PM)</string>
+    <string name="search_filter_dialog_end">End time (M/D/YYYY H:MM AM/PM)</string>
+    <string name="readme_title">Phone App</string>
+    <string name="readme_text">This app allows users to create and search phone bills for numerous customers. Bills belong to a single customer, and contain a list of calls—their caller, recipient, begin and end time, and duration.\n\nTo add a call to a new or existing bill click the ADD CALL button and fill out the appropriate fields. The customer name cannot be whitespace, and case is ignored when creating bills. Calls must end after they begin.\n\nTo search existing bills click the SEARCH CALLS button and select the desired name from the drop-down menu. The calls within that bill will populate the screen, and may be filtered for calls that began within a specific interval.\n\nCalls are saved as they are added.</string>
+    <string name="readme_okay">Got it!</string>
+    <string name="add_call_title">Add Call</string>
+    <string name="add_call_customer">Customer name</string>
+    <string name="add_call_caller">Caller number</string>
+    <string name="add_call_callee">Callee number</string>
+    <string name="add_call_begin">Begin date/time</string>
+    <string name="add_call_end">End date/time</string>
+    <string name="add_call_submit">Submit</string>
+    <string name="add_call_back">Back</string>
+</resources>
